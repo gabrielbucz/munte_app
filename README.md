@@ -138,7 +138,7 @@ erDiagram
 
 ## 🌐 Em produção
 
-A partir da Entrega 3.
+- **Aplicação web (PWA):** https://munte-app.onrender.com
 
 ## ▶️ Instruções de Execução
 
